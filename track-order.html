@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Your Order - Sneakerverse</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-shoe-prints logo-icon"></i>
+                    Sneakerverse
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <i class="fas fa-search nav-icon"></i>
+                    <i class="fas fa-shopping-bag nav-icon" id="cart-icon">
+                        <span class="cart-count">0</span>
+                    </i>
+                    <div class="user-profile" id="user-profile">
+                        <div class="user-avatar" id="user-avatar">U</div>
+                        <div class="user-name" id="user-name">Guest</div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="about" style="padding-top: 150px;">
+        <div class="container">
+            <h2 class="section-title">Track Your Order</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Order Tracking</h3>
+                    <p>Enter your order number and email address to track your package.</p>
+                    
+                    <div class="tracking-form">
+                        <form id="trackOrderForm">
+                            <div class="form-group">
+                                <label for="orderNumber">Order Number</label>
+                                <input type="text" id="orderNumber" class="form-control" required placeholder="e.g., SNK123456">
+                            </div>
+                            <div class="form-group">
+                                <label for="trackingEmail">Email Address</label>
+                                <input type="email" id="trackingEmail" class="form-control" required>
+                            </div>
+                            <button type="submit" class="btn">Track Order</button>
+                        </form>
+                    </div>
+                    
+                    <h4>Tracking Information</h4>
+                    <p>Once your order ships, you'll receive a tracking number via email. You can use this number to track your package on the courier's website.</p>
+                    
+                    <h4>Common Tracking Statuses</h4>
+                    <ul>
+                        <li><strong>Order Received:</strong> We've received your order</li>
+                        <li><strong>Processing:</strong> Your order is being prepared</li>
+                        <li><strong>Shipped:</strong> Your order is on its way</li>
+                        <li><strong>Out for Delivery:</strong> Your order will arrive today</li>
+                        <li><strong>Delivered:</strong> Your order has been delivered</li>
+                    </ul>
+                </div>
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Order Tracking">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sneakerverse</h3>
+                    <p>Your ultimate destination for premium sneakers in South Africa.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Customer Service</h3>
+                    <a href="shipping-policy.html">Shipping Policy</a>
+                    <a href="returns-refunds.html">Returns & Refunds</a>
+                    <a href="size-guide.html">Size Guide</a>
+                    <a href="payment-methods.html">Payment Methods</a>
+                    <a href="track-order.html">Track Your Order</a>
+                    <a href="faq.html">FAQ</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>123 Sneaker Street, Johannesburg</p>
+                    <p>+27 71 666 8547</p>
+                    <p>info@sneakerverse.co.za</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Sneakerverse. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Sneakerverse</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header (same as index.html) -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-shoe-prints logo-icon"></i>
+                    SneakerVerse
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <i class="fas fa-search nav-icon"></i>
+                    <i class="fas fa-shopping-bag nav-icon" id="cart-icon">
+                        <span class="cart-count">0</span>
+                    </i>
+                    <div class="user-profile" id="user-profile">
+                        <div class="user-avatar" id="user-avatar">U</div>
+                        <div class="user-name" id="user-name">Guest</div>
+                        <div class="user-dropdown">
+                            <a href="#" id="login-link"><i class="fas fa-sign-in-alt"></i> Login</a>
+                            <a href="#" id="signup-link"><i class="fas fa-user-plus"></i> Sign Up</a>
+                            <a href="#" id="employee-login-link"><i class="fas fa-user-tie"></i> Employee Login</a>
+                            <a href="#" id="logout-link" style="display: none;"><i class="fas fa-sign-out-alt"></i>
+                                Logout</a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contact Page Content -->
+    <section class="contact" style="padding-top: 150px;">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>Have questions about our products or need assistance with your order? Our friendly customer
+                        service team is here to help you with any inquiries.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Our Location</h4>
+                                <p>123 Sneaker Street, Braamfontein, Johannesburg, 2001, South Africa</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4>Phone Number</h4>
+                                <p>+27 71 666 8547</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email Address</h4>
+                                <p>info@sneakerverse.co.za</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4>Business Hours</h4>
+                                <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 9:00 AM - 4:00 PM<br>Sunday: 10:00 AM
+                                    - 2:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://x.com/" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/" class="social-link"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" class="form-control" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Store Locations -->
+    <section class="about">
+        <div class="container">
+            <h2 class="section-title">Our Store Locations</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Johannesburg Flagship Store</h3>
+                    <p>Visit our flagship store in the heart of Johannesburg's fashion district. Experience our complete
+                        collection and get personalized styling advice from our sneaker experts.</p>
+                    <p><strong>Address:</strong> 123 Sneaker Street, Braamfontein, Johannesburg</p>
+                    <p><strong>Phone:</strong> +27 71 666 8547</p>
+                    <p><strong>Hours:</strong> Mon-Fri: 9AM-6PM, Sat: 9AM-4PM, Sun: 10AM-2PM</p>
+                </div>
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80"
+                        alt="Store Location">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (same as index.html) -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sneakerverse</h3>
+                    <p>Your ultimate destination for premium sneakers in South Africa. Step into style with our curated
+                        collection.</p>
+                    <div class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Your email">
+                        <button class="newsletter-btn">Subscribe</button>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="#shop">Shop</a>
+                    <a href="faq.html">FAQ</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Customer Service</h3>
+                    <a href="shipping-policy.html">Shipping Policy</a>
+                    <a href="returns-refunds.html">Returns & Refunds</a>
+                    <a href="size-guide.html">Size Guide</a>
+                    <a href="payment-methods.html">Payment Methods</a>
+                    <a href="track-order.html">Track Your Order</a>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>123 Sneaker Street, Johannesburg</p>
+                    <p>+27 71 666 8547</p>
+                    <p>info@sneakerverse.co.za</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Sneakerverse. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
